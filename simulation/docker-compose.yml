@@ -12,7 +12,7 @@
 # El servicio `runner` (perfil opcional) es el runner autohospedado de GitHub Actions.
 
 x-floci: &floci
-  image: floci/floci:2.1.0@sha256:f5aa8c18302cedb4f2385f5c4e455b3efc77fee6bf7b6e5d1712b2817ba102db
+  image: floci/floci:2.7.0@sha256:a1e100040c3930a17ac3cf475a26688bd9c11b87ddfed37a3064259312338687
   restart: unless-stopped
   # El healthcheck de la imagen asume el puerto 4566; este usa el FLOCI_PORT de cada instancia.
   healthcheck:
